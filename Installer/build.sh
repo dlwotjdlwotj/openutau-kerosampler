@@ -1,6 +1,6 @@
 #!/bin/sh
 # Builds the resampler (MinGW-w64) and the plugin, gathers them into build/ and makes
-# dist/kerosampler-<version>-setup.exe.
+# dist/kerosampler-setup.exe (fixed name; the version is shown in the installer).
 # Usage: OPENUTAU_DIR=<folder with OpenUtau.Core.dll and Avalonia*.dll> ./build.sh
 set -e
 cd "$(dirname "$0")"
@@ -19,6 +19,6 @@ cp $ROOT/Plugin/bin/Release/net10.0/OpenUtauKero.dll build/
 # license page as UTF-8 only with a BOM.
 { printf '\357\273\277'; cat $ROOT/LICENSE; printf '\n\n'; sed '1s/^\xEF\xBB\xBF//' $ROOT/THIRD_PARTY_NOTICES.txt; } > build/LICENSE.txt
 (cd build && makensis -V2 installer.nsi)
-mv build/kerosampler-$VERSION-setup.exe $ROOT/dist/
+mv build/kerosampler-setup.exe $ROOT/dist/
 
-echo "built dist/kerosampler-$VERSION-setup.exe"
+echo "built dist/kerosampler-setup.exe ($VERSION)"

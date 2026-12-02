@@ -16,7 +16,7 @@ Unicode true
 !define OU_UNINST_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\OpenUtau"
 
 Name "${PRODUCT_NAME} ${PRODUCT_VERSION}"
-OutFile "kerosampler-${PRODUCT_VERSION}-setup.exe"
+OutFile "kerosampler-setup.exe"   ; fixed name so releases/latest/download/kerosampler-setup.exe works
 RequestExecutionLevel user        ; writes only to the OpenUtau data folder, LocalAppData and HKCU
 InstallDir ""
 ShowInstDetails show
