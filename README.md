@@ -26,36 +26,30 @@ The installer and exe are not code-signed, so Windows SmartScreen may warn on fi
 
 ## Usage
 
-1. In the track header, click the renderer name (WORLDLINE-R by default) and choose **CLASSIC**.
-2. Open the track settings (gear icon) and choose **Resampler: kerosampler\kerosampler.exe**. **Set As Default** makes it the default for new CLASSIC tracks.
+1. In the track header, click the renderer name and choose **CLASSIC**.
+2. Click the gear icon and set **Resampler** to **kerosampler\kerosampler.exe**.
 
-   ![Track Settings with kerosampler selected](docs/track-settings.png)
+   ![Track Settings](docs/track-settings.png)
 
-3. Press play. The whole track is hard-tuned (chromatic scale, full strength) with no further setup.
+3. Press play. Every note is hard-tuned.
 
-### Kero Settings
+### Per-part settings
 
-1. Open a part in the piano roll and choose **Batch Edits → External → Kero settings...**.
+1. In the piano roll, choose **Batch Edits → External → Kero settings...**.
 
-   ![Batch Edits → External → Kero settings...](docs/batch-menu.png)
+   ![Batch Edits menu](docs/batch-menu.png)
 
-2. Set the values. **Auto** fills in Key and Scale from the part's notes.
+2. Pick the key and scale (**Auto** detects them), then press **Apply to part**.
 
-   ![Kero Settings window](docs/kero-settings.png)
+   ![Kero Settings](docs/kero-settings.png)
 
-   | Setting | What it does |
-   |---|---|
-   | Amount | 0 = off to 100 = fully locked. Keep it at 100 and raise Retune Speed for softer correction. |
-   | Key / Scale | Major, minor (natural), chromatic (any key) or custom. |
-   | Notes | One-octave piano showing the notes the pitch can snap to (the dot marks the key). Click a key to add or remove it; the scale becomes "Custom". |
-   | Retune Speed | ms. 0 = instant (hard tune); higher = smoother. |
+| Setting | |
+|---|---|
+| Amount | Correction strength, 0–100 |
+| Key / Scale | Notes to snap to: major, minor, chromatic, or click piano keys for a custom set |
+| Retune Speed | 0 ms = instant hard tune; higher = smoother |
 
-3. Press **Apply to part**. Every note in the part gets these values; other parts, even on the same track, can have their own.
-
-- Notes added to the part later (drawn, pasted or split) and notes whose lyrics change get the same values automatically.
-- Changing a value on one note in the note properties panel changes the whole part. One Ctrl+Z undoes it.
-- With major or minor, a note's own pitch is always allowed, so off-scale notes you wrote on purpose stay where they are.
-- For more pronounced steps, draw the pitch curve in the piano roll (slides between notes, falls at phrase ends). kerosampler adds no pitch wobble of its own.
+Notes added to the part later get the same settings automatically.
 
 ## Flags
 
