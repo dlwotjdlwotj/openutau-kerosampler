@@ -1,6 +1,7 @@
 ; kerosampler installer for OpenUtau (NSIS 3, Unicode). Build with ./build.sh, which gathers
-; kerosampler.exe, kerosampler.yaml, OpenUtauKero.dll, README.md and THIRD_PARTY_NOTICES.txt
-; (UTF-8 with BOM for the license page) into build/ and runs makensis there.
+; kerosampler.exe, kerosampler.yaml, OpenUtauKero.dll, README.md and LICENSE.txt (the license
+; followed by the third-party notices, UTF-8 with BOM for the license page) into build/ and
+; runs makensis there.
 
 Unicode true
 !include "MUI2.nsh"
@@ -28,7 +29,7 @@ Var DataDir                       ; OpenUtau data folder (Resamplers lives here)
 !define MUI_ABORTWARNING
 !define MUI_WELCOMEPAGE_TEXT "This installs kerosampler ${PRODUCT_VERSION}, a hard-tune resampler for OpenUtau.$\r$\n$\r$\nAfter installing, set a track's renderer to CLASSIC and its resampler to kerosampler to pitch-snap every note. Per-part settings are in the piano roll under Batch Edits > Others > Kero settings.$\r$\n$\r$\nAn earlier 'OpenUtau autotune' install is replaced.$\r$\n$\r$\nClose OpenUtau before continuing."
 !insertmacro MUI_PAGE_WELCOME
-!insertmacro MUI_PAGE_LICENSE "THIRD_PARTY_NOTICES.txt"
+!insertmacro MUI_PAGE_LICENSE "LICENSE.txt"
 !define MUI_DIRECTORYPAGE_TEXT_TOP "Select the folder that contains OpenUtau.exe. An installed OpenUtau is found automatically; for the portable version, select its folder."
 !define MUI_DIRECTORYPAGE_TEXT_DESTINATION "OpenUtau folder"
 !insertmacro MUI_PAGE_DIRECTORY
@@ -127,7 +128,7 @@ Section "kerosampler" SecMain
   File "kerosampler.exe"
   File "kerosampler.yaml"
   File "README.md"
-  File "THIRD_PARTY_NOTICES.txt"
+  File "LICENSE.txt"
   SetOutPath "$DataDir\Plugins"
   File "OpenUtauKero.dll"
   CreateDirectory "${UNINST_DIR}"
@@ -150,7 +151,7 @@ Section "Uninstall"
     Delete "$0\Resamplers\kerosampler\kerosampler.exe"
     Delete "$0\Resamplers\kerosampler\kerosampler.yaml"
     Delete "$0\Resamplers\kerosampler\README.md"
-    Delete "$0\Resamplers\kerosampler\THIRD_PARTY_NOTICES.txt"
+    Delete "$0\Resamplers\kerosampler\LICENSE.txt"
     RMDir "$0\Resamplers\kerosampler"
   ${EndIf}
   Delete "$INSTDIR\uninstall.exe"

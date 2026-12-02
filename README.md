@@ -61,4 +61,4 @@ Open a part in the piano roll and choose **Batch Edits → Others → Kero setti
 
 Releasing: set `VERSION` (OpenUtau version it was built against, then the release number), build the installer, tag the commit with the same version.
 
-License: kerosampler.exe includes a GPL-2.0-or-later library (spline), so it is distributed under GPL v2 or later. See `THIRD_PARTY_NOTICES.txt`.
+License: MIT (`LICENSE`). The resampler links third-party code under MIT, BSD and similar permissive licenses; see `THIRD_PARTY_NOTICES.txt`.

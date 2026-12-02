@@ -27,12 +27,12 @@ OBJ=build/obj-${1:-native}
 mkdir -p "$OBJ"
 
 CFLAGS="-O2 -DNOMINMAX -include src/compat_min.h -DFP_TYPE=double -I$T/include -I$T/libgvps -I$T/libpyin"
-CXXFLAGS="-O2 -std=c++17 -DNOMINMAX -DFP_TYPE=double -I$T/OpenUtau/cpp -I$T/World/src -I$T/libpyin -I$T/include -I$T/spline/src -I$NPY"
+CXXFLAGS="-O2 -std=c++17 -DNOMINMAX -Isrc/compat -DFP_TYPE=double -I$T/OpenUtau/cpp -I$T/World/src -I$T/libpyin -I$T/include -I$NPY"
 
 compile() {  # compiler flags source
   o="$OBJ/$(echo "$3" | tr '/.' '__').o"
   newest=$3
-  case $3 in src/*) for h in src/*.h; do [ "$h" -nt "$newest" ] && newest=$h; done ;; esac
+  case $3 in src/*|*/effects.cpp) for h in src/*.h src/compat/*.h; do [ "$h" -nt "$newest" ] && newest=$h; done ;; esac
   [ "$o" -nt "$newest" ] || $1 $2 -c "$3" -o "$o"
 }
 for f in $T/libgvps/*.c $T/libpyin/*.c; do compile $CC "$CFLAGS" "$f"; done
