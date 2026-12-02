@@ -1,22 +1,17 @@
 # kerosampler
 
-[![Download](https://img.shields.io/badge/download-windows%20installer-4ea6ea?style=for-the-badge&logo=github&labelColor=FF347C)](https://github.com/dlwotjdlwotj/openutau-kerosampler/releases/latest/download/kerosampler-setup.exe)
+A hard-tune resampler for OpenUtau: Auto-Tune-style pitch correction that gives every note the robotic "kerokero" vocal effect (ケロケロボイス).
 
-![OpenUtau](https://img.shields.io/badge/OpenUtau-0.1.576-FF347C?style=flat-square)
-![Platform](https://img.shields.io/badge/platform-Windows-4ea6ea?style=flat-square)
-![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
-
-A hard-tune resampler for OpenUtau. It puts the Auto-Tune-style "kerokero" vocal effect (ケロケロボイス) on every note of a track: pitch correction that snaps each note to the scale, with the robotic steps between notes. A plugin adds per-part settings to the piano roll.
-
-OpenUtau용 오토튠(하드튠) 효과 리샘플러 · OpenUtau用オートチューン(ケロケロボイス)リサンプラー
+Auto-Tune (hard-tune) resampler for OpenUtau · OpenUtau용 오토튠(하드튠) 효과 리샘플러 · OpenUtau用オートチューン(ケロケロボイス)リサンプラー
 
 ## Features
 
-- **Hard tune on every note**: notes snap to the scale, and pitch moves become robotic steps.
 - **Same voice as OpenUtau**: notes are rendered by OpenUtau's own worldline engine first, so only the tuning changes.
 - **Per-part settings**: key and scale (detected automatically, or picked on a piano keyboard), amount and retune speed.
 
 ## Install
+
+Built for OpenUtau 0.1.576.
 
 1. Download the installer:
 
