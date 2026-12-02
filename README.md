@@ -1,6 +1,9 @@
 # kerosampler — hard-tune resampler for OpenUtau
 
 A UTAU-compatible resampler that puts the hard-tuned "kerokero" vocal effect (ケロケロボイス) on every note of a track, plus a plugin for per-part settings.
+It gives OpenUtau voices the Auto-Tune-style hard-tune sound: pitch correction that snaps every note to the scale, with the robotic steps between notes.
+
+OpenUtau용 오토튠(하드튠) 효과 리샘플러 · OpenUtau用オートチューン(ケロケロボイス)リサンプラー
 
 **Version** `OpenUtau version-release`, e.g. `0.1.576-1` = built for OpenUtau 0.1.576, release 1. The release number goes up only when a new build is published. The current value is in `VERSION`.
 
@@ -63,3 +66,5 @@ Open a part in the piano roll and choose **Batch Edits → Others → Kero setti
 Releasing: set `VERSION` (OpenUtau version it was built against, then the release number), build the installer, tag the commit with the same version.
 
 License: MIT (`LICENSE`). The resampler links third-party code under MIT, BSD and similar permissive licenses; see `THIRD_PARTY_NOTICES.txt`.
+
+Auto-Tune is a registered trademark of Antares Audio Technologies. kerosampler is not affiliated with or endorsed by Antares.
