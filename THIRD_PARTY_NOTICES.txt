@@ -1,6 +1,17 @@
-kerosampler.exe links the following third-party code. Because it includes the GPL-2.0-or-later
-'spline' library (used by OpenUtau's worldline effects), kerosampler.exe as a whole is distributed
-under the GNU GPL v2 or later. Full source and build scripts are in the source/ folder.
+Third-party code in kerosampler
+
+kerosampler.exe (the resampler) statically links the code listed below. Because that
+includes the GPL-2.0-or-later 'spline' library (used by OpenUtau's worldline tension
+effect), kerosampler.exe as a whole is distributed under the GNU GPL version 2 or later.
+Its complete corresponding source code, including the build scripts and the patched
+third-party sources, is distributed with each release as
+kerosampler-<version>-source.zip.
+
+OpenUtauKero.dll (the plugin) contains only kerosampler's own code. At run time it uses
+OpenUtau.Core (MIT), Avalonia (MIT) and Serilog (Apache-2.0) from the OpenUtau
+installation; none of them are included here.
+
+The installer is built with NSIS (zlib/libpng license).
 
 ==============================================================================
 OpenUtau (worldline engine, ported worldline resampler code) - MIT
@@ -130,6 +141,12 @@ SOFTWARE.
 ==============================================================================
 spline - GPL-2.0-or-later
 ==============================================================================
+Copyright (C) 2011, 2014, 2016, 2021 Tino Kluge (ttk448 at gmail.com)
+
+This program is free software; you can redistribute it and/or modify it under the
+terms of the GNU General Public License as published by the Free Software Foundation;
+either version 2 of the License, or (at your option) any later version.
+
                     GNU GENERAL PUBLIC LICENSE
                        Version 2, June 1991
 
@@ -472,11 +489,8 @@ Public License instead of this License.
 
 
 ==============================================================================
-libpyin - BSD (license from source header)
+libpyin - BSD 3-clause (license from source headers)
 ==============================================================================
-libpyin
-===
-
 Copyright (c) 2015-2017, Kanru Hua
 All rights reserved.
 
@@ -504,3 +518,62 @@ LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
 ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
 SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+==============================================================================
+MinGW-w64 runtime (statically linked C runtime start-up, math and printf code)
+==============================================================================
+The C runtime start-up files are in the public domain. libstdc++ and libgcc are
+covered by the GCC Runtime Library Exception. The other linked parts carry these notices:
+
+--- mingw-w64 (math functions) - Zope Public License 2.1
+Copyright (c) 2009-2016 the mingw-w64 project
+
+Redistribution and use in source and binary forms, with or without modification, are
+permitted provided that the following conditions are met:
+   1. Redistributions in source code must retain the accompanying copyright notice,
+      this list of conditions, and the following disclaimer.
+   2. Redistributions in binary form must reproduce the accompanying copyright
+      notice, this list of conditions, and the following disclaimer in the
+      documentation and/or other materials provided with the distribution.
+   3. Names of the copyright holders must not be used to endorse or promote products
+      derived from this software without prior written permission from the copyright
+      holders.
+   4. The right to distribute this software or to use it for any purpose does not
+      give you the right to use Servicemarks (sm) or Trademarks (tm) of the copyright
+      holders. Use of them is covered by separate agreement with the copyright holders.
+   5. If any files are modified, you must cause the modified files to carry prominent
+      notices stating that you changed the files and the date of any change.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS ``AS IS'' AND ANY EXPRESSED OR
+IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL
+THE COPYRIGHT HOLDERS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT,
+STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT
+OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+--- gdtoa (number formatting and parsing)
+Copyright (C) 1997-2001 Lucent Technologies
+Copyright (C) 2004, 2005 David M. Gay
+
+Permission to use, copy, modify, and distribute this software and its documentation
+for any purpose and without fee is hereby granted, provided that the above copyright
+notice appear in all copies and that both that the copyright notice and this
+permission notice and warranty disclaimer appear in supporting documentation, and
+that the name of Lucent or any of its entities (and the name of the author or any of
+his current or former employers) not be used in advertising or publicity pertaining
+to distribution of the software without specific, written prior permission.
+
+LUCENT AND THE AUTHOR DISCLAIM ALL WARRANTIES WITH REGARD TO THIS SOFTWARE, INCLUDING
+ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL LUCENT OR ANY
+OF ITS ENTITIES, OR THE AUTHOR OR ANY OF HIS CURRENT OR FORMER EMPLOYERS, BE LIABLE
+FOR ANY SPECIAL, INDIRECT OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER
+RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT,
+NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
+PERFORMANCE OF THIS SOFTWARE.
+
+--- mingw printf (Keith Marshall)
+This is free software. You may redistribute and/or modify it as you see fit, without
+restriction of copyright.
