@@ -36,11 +36,12 @@ Open a part in the piano roll and choose **Batch Edits → Others → Kero setti
 | Amount | 0 = off to 100 = fully locked. Keep it at 100 and use retune speed for softer correction |
 | Key / Scale | Major, minor (natural), chromatic (any key), custom. "Auto" detects the key from the part's notes |
 | Notes | One-octave piano showing the notes the pitch can snap to (the dot marks the key). Click a key to add or remove it; the scale then becomes "Custom" |
-| Retune speed | ms; 0 = instant (hard tune), higher = smoother |
+| Retune Speed | ms; 0 = instant (hard tune), higher = smoother |
 
 - **Apply to part** gives every note in the part the same values. Other parts, even on the same track, can have their own.
 - Notes added to the part afterwards (drawn, pasted or split) and notes whose lyrics change get the same values automatically.
 - Changing a value on one note in the note properties panel changes the whole part (no exceptions). One Ctrl+Z undoes it all.
+- In the note properties panel the values are numbers: **kero amount** 0–100, **kero key** 0 = C … 11 = B, **kero scale** 0 = major, 1 = minor, 2 = chromatic, **kero retune speed** in ms, **kero notes** a 12-bit mask of allowed notes (bit 0 = C; 0 = use key and scale).
 - Values are stored in the notes, so they survive reopening the project.
 - No cache clearing is needed when you change settings; only changed notes are re-rendered. After replacing kerosampler.exe itself, clear the cache once (Tools → Clear cache).
 - With major or minor, a note's own pitch is always allowed, so off-scale notes you wrote on purpose are not pulled away.

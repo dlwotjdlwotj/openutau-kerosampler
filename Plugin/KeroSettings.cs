@@ -15,10 +15,10 @@ namespace Kerosampler {
 
         public static readonly UExpressionDescriptor[] Descriptors = {
             new("kero amount", AmountAbbr, 0, 100, 100, "Ta", skipOutputIfDefault: true),
-            new("kero key (0=C ... 11=B)", KeyAbbr, 0, 11, 0, "Tk", skipOutputIfDefault: true),
-            new("kero scale (0=major 1=minor 2=chromatic)", ScaleAbbr, 0, 2, 2, "Ts", skipOutputIfDefault: true),
-            new("kero retune speed (ms)", RetuneAbbr, 0, 200, 0, "Tr", skipOutputIfDefault: true),
-            new("kero custom notes (bit mask, 0 = key/scale)", MaskAbbr, 0, 4095, 0, "Tm", skipOutputIfDefault: true),
+            new("kero key", KeyAbbr, 0, 11, 0, "Tk", skipOutputIfDefault: true),
+            new("kero scale", ScaleAbbr, 0, 2, 2, "Ts", skipOutputIfDefault: true),
+            new("kero retune speed", RetuneAbbr, 0, 200, 0, "Tr", skipOutputIfDefault: true),
+            new("kero notes", MaskAbbr, 0, 4095, 0, "Tm", skipOutputIfDefault: true),
         };
 
         public static readonly HashSet<string> Abbrs = Descriptors.Select(d => d.abbr).ToHashSet();

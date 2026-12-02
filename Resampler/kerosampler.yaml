@@ -3,7 +3,7 @@
 # To change them for the whole project, use "Add all expressions suggested by renderers"
 # in the Expressions dialog and change the default values there.
 expressions:
-  aamt:
+  aamt:   # 0 = off ... 100 = fully locked
     name: kero amount
     abbr: aamt
     type: Numerical
@@ -13,8 +13,8 @@ expressions:
     is_flag: true
     flag: Ta
     skip_output_if_default: true
-  akey:
-    name: kero key (0=C ... 11=B)
+  akey:   # 0 = C ... 11 = B
+    name: kero key
     abbr: akey
     type: Numerical
     min: 0
@@ -23,8 +23,8 @@ expressions:
     is_flag: true
     flag: Tk
     skip_output_if_default: true
-  ascl:
-    name: kero scale (0=major 1=minor 2=chromatic)
+  ascl:   # 0 = major, 1 = minor (natural), 2 = chromatic
+    name: kero scale
     abbr: ascl
     type: Numerical
     min: 0
@@ -33,8 +33,8 @@ expressions:
     is_flag: true
     flag: Ts
     skip_output_if_default: true
-  artn:
-    name: kero retune speed (ms)
+  artn:   # milliseconds; 0 = instant
+    name: kero retune speed
     abbr: artn
     type: Numerical
     min: 0
@@ -43,8 +43,8 @@ expressions:
     is_flag: true
     flag: Tr
     skip_output_if_default: true
-  amsk:
-    name: kero custom notes (bit mask, 0 = key/scale)
+  amsk:   # allowed notes as a 12-bit mask (bit 0 = C); 0 = use key and scale
+    name: kero notes
     abbr: amsk
     type: Numerical
     min: 0

@@ -36,7 +36,7 @@ namespace Kerosampler {
 
         SettingsWindow(UVoicePart part) {
             this.part = part;
-            Title = "Kero";
+            Title = "Kero Settings";
             Width = 380;
             SizeToContent = SizeToContent.Height;
             CanResize = false;
@@ -65,7 +65,7 @@ namespace Kerosampler {
             AddRow(grid, 2, "Scale", scale, null);
             AddRow(grid, 3, "Notes", notes, null);
             Grid.SetColumnSpan(notes, 2);
-            AddRow(grid, 4, "Retune speed", retune, ValueLabel(retune, "ms"));
+            AddRow(grid, 4, "Retune Speed", retune, ValueLabel(retune, "ms"));
             Load(s);
 
             status = new TextBlock { Opacity = 0.7, TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 4, 0, 8) };
@@ -73,7 +73,7 @@ namespace Kerosampler {
 
             var apply = new Button { Content = "Apply to part", IsDefault = true };
             apply.Click += (_, _) => Apply();
-            var reset = new Button { Content = "Defaults" };
+            var reset = new Button { Content = "Reset" };
             reset.Click += (_, _) => Load(KeroSettings.Default);
             var close = new Button { Content = "Close", IsCancel = true };
             close.Click += (_, _) => Close();
@@ -187,7 +187,7 @@ namespace Kerosampler {
         static void MessageBox(Window? owner, string text) {
             var ok = new Button { Content = "OK", HorizontalAlignment = HorizontalAlignment.Right };
             var box = new Window {
-                Title = "Kero", Width = 300, SizeToContent = SizeToContent.Height, CanResize = false,
+                Title = "Kero Settings", Width = 300, SizeToContent = SizeToContent.Height, CanResize = false,
                 WindowStartupLocation = WindowStartupLocation.CenterOwner,
                 Content = new StackPanel { Margin = new Thickness(16), Spacing = 12, Children = { new TextBlock { Text = text, TextWrapping = TextWrapping.Wrap }, ok } },
             };
