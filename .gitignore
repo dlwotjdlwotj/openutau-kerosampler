@@ -1,0 +1,19 @@
+# build outputs
+Resampler/build/
+Resampler/build.manifest.tmp
+Resampler/src/manifest_yaml.h
+Plugin/bin/
+Plugin/obj/
+dev/plugin-test/bin/
+dev/plugin-test/obj/
+Installer/build/
+dist/
+
+# fetched by Resampler/fetch_deps.sh
+Resampler/third_party/
+
+# analysis data
+__pycache__/
+*.wav
+*.npy
+*.mp3

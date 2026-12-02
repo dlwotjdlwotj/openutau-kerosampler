@@ -1,0 +1,55 @@
+# OpenUtau resampler manifest for kerosampler.exe (same folder, same name).
+# Every note is pitch-snapped by default; no setup is needed.
+# To change them for the whole project, use "Add all expressions suggested by renderers"
+# in the Expressions dialog and change the default values there.
+expressions:
+  aamt:
+    name: kero amount
+    abbr: aamt
+    type: Numerical
+    min: 0
+    max: 100
+    default_value: 100
+    is_flag: true
+    flag: Ta
+    skip_output_if_default: true
+  akey:
+    name: kero key (0=C ... 11=B)
+    abbr: akey
+    type: Numerical
+    min: 0
+    max: 11
+    default_value: 0
+    is_flag: true
+    flag: Tk
+    skip_output_if_default: true
+  ascl:
+    name: kero scale (0=major 1=minor 2=chromatic)
+    abbr: ascl
+    type: Numerical
+    min: 0
+    max: 2
+    default_value: 2
+    is_flag: true
+    flag: Ts
+    skip_output_if_default: true
+  artn:
+    name: kero retune speed (ms)
+    abbr: artn
+    type: Numerical
+    min: 0
+    max: 200
+    default_value: 0
+    is_flag: true
+    flag: Tr
+    skip_output_if_default: true
+  amsk:
+    name: kero custom notes (bit mask, 0 = key/scale)
+    abbr: amsk
+    type: Numerical
+    min: 0
+    max: 4095
+    default_value: 0
+    is_flag: true
+    flag: Tm
+    skip_output_if_default: true
