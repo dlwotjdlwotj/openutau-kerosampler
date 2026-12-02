@@ -49,23 +49,6 @@ The installer and exe are not code-signed, so Windows SmartScreen may warn on fi
 | Key / Scale | Notes to snap to: major, minor, chromatic, or click piano keys for a custom set |
 | Retune Speed | 0 ms = instant hard tune; higher = smoother |
 
-## Flags
-
-Kero Settings writes these as expressions; you can also edit them in the note properties panel or the Expressions dialog.
-
-- **Ta** (kero amount): correction strength
-  - 0 to 100, default 100
-- **Tk** (kero key): key root, 0 = C … 11 = B
-  - default 0; only used with Ts 0 or 1
-- **Ts** (kero scale): 0 = major, 1 = minor (natural), 2 = chromatic
-  - default 2
-- **Tr** (kero retune speed): how fast the pitch reaches the target, in ms
-  - 0 to 200, default 0 (instant)
-- **Tm** (kero notes): allowed notes as a 12-bit mask, bit 0 = C … bit 11 = B; overrides Tk and Ts
-  - 0 to 4095, default 0 (use Tk and Ts)
-
-OpenUtau's worldline flags work as usual: **g** (gender), **Mt** (tension), **Mb** (breathiness), **Mv** (voicing) and **P** (normalize).
-
 ## Notes
 
 - CLASSIC renderer only. WORLDLINE-R, the default for classic voicebanks, cannot use external resamplers, and switching to CLASSIC can make note transitions sound slightly different.
