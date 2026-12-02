@@ -48,20 +48,23 @@ kerosampler was called "OpenUtau autotune" before. The installer removes the old
 
 ### Kero Settings
 
-Open a part in the piano roll and choose **Batch Edits → External → Kero settings...**.
+1. Open a part in the piano roll and choose **Batch Edits → External → Kero settings...**.
 
-![Batch Edits → External → Kero settings...](docs/batch-menu.png)
+   ![Batch Edits → External → Kero settings...](docs/batch-menu.png)
 
-![Kero Settings window](docs/kero-settings.png)
+2. Set the values. **Auto** fills in Key and Scale from the part's notes.
 
-| Setting | What it does |
-|---|---|
-| Amount | 0 = off to 100 = fully locked. Keep it at 100 and raise Retune Speed for softer correction. |
-| Key / Scale | Major, minor (natural), chromatic (any key) or custom. **Auto** detects the key and scale from the part's notes. |
-| Notes | One-octave piano showing the notes the pitch can snap to (the dot marks the key). Click a key to add or remove it; the scale becomes "Custom". |
-| Retune Speed | ms. 0 = instant (hard tune); higher = smoother. |
+   ![Kero Settings window](docs/kero-settings.png)
 
-- **Apply to part** gives every note in the part the same values. Other parts, even on the same track, can have their own.
+   | Setting | What it does |
+   |---|---|
+   | Amount | 0 = off to 100 = fully locked. Keep it at 100 and raise Retune Speed for softer correction. |
+   | Key / Scale | Major, minor (natural), chromatic (any key) or custom. **Auto** detects the key and scale from the part's notes. |
+   | Notes | One-octave piano showing the notes the pitch can snap to (the dot marks the key). Click a key to add or remove it; the scale becomes "Custom". |
+   | Retune Speed | ms. 0 = instant (hard tune); higher = smoother. |
+
+3. Press **Apply to part**. Every note in the part gets these values; other parts, even on the same track, can have their own.
+
 - Notes added to the part later (drawn, pasted or split) and notes whose lyrics change get the same values automatically.
 - Changing a value on one note in the note properties panel changes the whole part. One Ctrl+Z undoes it.
 - Values are stored in the notes and saved with the project.
