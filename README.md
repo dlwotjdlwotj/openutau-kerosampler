@@ -24,12 +24,6 @@ OpenUtau용 오토튠(하드튠) 효과 리샘플러 · OpenUtau用オートチ�
 
 The installer and exe are not code-signed, so Windows SmartScreen may warn on first run: choose **More info → Run anyway**. Uninstall from Windows Settings → Apps.
 
-<details>
-<summary>Manual install</summary>
-
-Put `kerosampler.exe` and `kerosampler.yaml` in a folder under `Resamplers`, and `OpenUtauKero.dll` in `Plugins` (portable OpenUtau: inside the OpenUtau folder; installed OpenUtau: inside Documents\OpenUtau). Keep no other exe files in that resampler folder, since OpenUtau lists every exe there as a resampler. Restart OpenUtau.
-</details>
-
 ## Usage
 
 1. In the track header, click the renderer name (WORLDLINE-R by default) and choose **CLASSIC**.
