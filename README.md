@@ -12,10 +12,9 @@ OpenUtau용 오토튠(하드튠) 효과 리샘플러 · OpenUtau用オートチ�
 
 ## Features
 
-- **Hard tune on every note**: notes snap to the scale; pitch moves become steps with the characteristic texture (TD-PSOLA).
+- **Hard tune on every note**: notes snap to the scale, and pitch moves become robotic steps.
 - **Same voice as OpenUtau**: notes are rendered by OpenUtau's own worldline engine first, so only the tuning changes.
-- **Per-part settings**: key, scale or hand-picked notes on a piano keyboard, amount and retune speed, set from **Batch Edits → External → Kero settings...**. Key and scale can be detected from the part's notes.
-- **No setup to try it**: chromatic scale and full hard tune by default; choose the resampler and press play.
+- **Per-part settings**: key and scale (detected automatically, or picked on a piano keyboard), amount and retune speed.
 
 ## Install
 
@@ -31,12 +30,6 @@ The installer and exe are not code-signed, so Windows SmartScreen may warn on fi
 Put `kerosampler.exe` and `kerosampler.yaml` in a folder under `Resamplers`, and `OpenUtauKero.dll` in `Plugins` (portable OpenUtau: inside the OpenUtau folder; installed OpenUtau: inside Documents\OpenUtau). Keep no other exe files in that resampler folder, since OpenUtau lists every exe there as a resampler. Restart OpenUtau.
 </details>
 
-<details>
-<summary>Upgrading from "OpenUtau autotune"</summary>
-
-kerosampler was called "OpenUtau autotune" before. The installer removes the old `Resamplers\autotune` folder and `OpenUtauAutotune.dll`. Tracks that used the old resampler need **kerosampler** selected again; their settings carry over the next time you press Apply in Kero Settings.
-</details>
-
 ## Usage
 
 1. In the track header, click the renderer name (WORLDLINE-R by default) and choose **CLASSIC**.
@@ -44,7 +37,7 @@ kerosampler was called "OpenUtau autotune" before. The installer removes the old
 
    ![Track Settings with kerosampler selected](docs/track-settings.png)
 
-3. Press play. The whole track is hard-tuned.
+3. Press play. The whole track is hard-tuned (chromatic scale, full strength) with no further setup.
 
 ### Kero Settings
 
@@ -59,7 +52,7 @@ kerosampler was called "OpenUtau autotune" before. The installer removes the old
    | Setting | What it does |
    |---|---|
    | Amount | 0 = off to 100 = fully locked. Keep it at 100 and raise Retune Speed for softer correction. |
-   | Key / Scale | Major, minor (natural), chromatic (any key) or custom. **Auto** detects the key and scale from the part's notes. |
+   | Key / Scale | Major, minor (natural), chromatic (any key) or custom. |
    | Notes | One-octave piano showing the notes the pitch can snap to (the dot marks the key). Click a key to add or remove it; the scale becomes "Custom". |
    | Retune Speed | ms. 0 = instant (hard tune); higher = smoother. |
 
@@ -67,7 +60,6 @@ kerosampler was called "OpenUtau autotune" before. The installer removes the old
 
 - Notes added to the part later (drawn, pasted or split) and notes whose lyrics change get the same values automatically.
 - Changing a value on one note in the note properties panel changes the whole part. One Ctrl+Z undoes it.
-- Values are stored in the notes and saved with the project.
 - With major or minor, a note's own pitch is always allowed, so off-scale notes you wrote on purpose stay where they are.
 - For more pronounced steps, draw the pitch curve in the piano roll (slides between notes, falls at phrase ends). kerosampler adds no pitch wobble of its own.
 
@@ -91,8 +83,7 @@ OpenUtau's worldline flags work as usual: **g** (gender), **Mt** (tension), **Mb
 ## Notes
 
 - CLASSIC renderer only. WORLDLINE-R, the default for classic voicebanks, cannot use external resamplers, and switching to CLASSIC can make note transitions sound slightly different.
-- Snapping follows the pitch curve OpenUtau passes in, so overlapping notes pick the same pitch.
-- The same note always renders the same way, so OpenUtau's render cache works. After replacing kerosampler.exe itself, clear the cache once (**Tools → Clear cache**).
+- After updating kerosampler, clear the render cache once (**Tools → Clear cache**); otherwise notes rendered by the old version are reused.
 
 ## Building from source
 
