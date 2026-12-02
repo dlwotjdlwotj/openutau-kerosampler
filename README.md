@@ -18,9 +18,11 @@ OpenUtau용 오토튠(하드튠) 효과 리샘플러 · OpenUtau用オートチ�
 
 ## Install
 
-1. Download **[kerosampler-setup.exe](https://github.com/dlwotjdlwotj/openutau-kerosampler/releases/latest/download/kerosampler-setup.exe)** from the [latest release](https://github.com/dlwotjdlwotj/openutau-kerosampler/releases/latest). The "Source code" archives on the release page are for developers.
+1. Download the installer:
+
+   [![Download kerosampler-setup.exe](https://img.shields.io/badge/download-kerosampler--setup.exe-4ea6ea?style=for-the-badge&logo=github&labelColor=FF347C)](https://github.com/dlwotjdlwotj/openutau-kerosampler/releases/latest/download/kerosampler-setup.exe)
+
 2. Close OpenUtau and run the installer. An installed OpenUtau is found automatically; for the portable version, select the folder that contains OpenUtau.exe.
-3. Start OpenUtau.
 
 The installer and exe are not code-signed, so Windows SmartScreen may warn on first run: choose **More info → Run anyway**. Uninstall from Windows Settings → Apps.
 
@@ -30,8 +32,6 @@ The installer and exe are not code-signed, so Windows SmartScreen may warn on fi
 2. Click the gear icon and set **Resampler** to **kerosampler\kerosampler.exe**.
 
    ![Track Settings](docs/track-settings.png)
-
-3. Press play. Every note is hard-tuned.
 
 ### Per-part settings
 
@@ -48,8 +48,6 @@ The installer and exe are not code-signed, so Windows SmartScreen may warn on fi
 | Amount | Correction strength, 0–100 |
 | Key / Scale | Notes to snap to: major, minor, chromatic, or click piano keys for a custom set |
 | Retune Speed | 0 ms = instant hard tune; higher = smoother |
-
-Notes added to the part later get the same settings automatically.
 
 ## Flags
 
