@@ -6,7 +6,9 @@ Auto-Tune (hard-tune) resampler for OpenUtau · OpenUtau용 오토튠(하드튠)
 
 ## Sample
 
-Before → after: [kerosampler-sample.mp4](docs/samples/kerosampler-sample.mp4) (kerosampler off, then on)
+Before → after (kerosampler off, then on):
+
+https://github.com/user-attachments/assets/b9cc9315-de2c-4f68-9e8f-5ac8bb67e35b
 
 ## Features
 
