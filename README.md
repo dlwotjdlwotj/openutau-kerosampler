@@ -85,15 +85,6 @@ OpenUtau's worldline flags work as usual: **g** (gender), **Mt** (tension), **Mb
 - CLASSIC renderer only. WORLDLINE-R, the default for classic voicebanks, cannot use external resamplers, and switching to CLASSIC can make note transitions sound slightly different.
 - After updating kerosampler, clear the render cache once (**Tools → Clear cache**); otherwise notes rendered by the old version are reused.
 
-## Building from source
-
-- `Resampler`: `./build.sh windows` (MinGW-w64 cross build) or `./build.sh` (Linux/macOS). `fetch_deps.sh` fetches the dependencies at the commits OpenUtau uses.
-- `Plugin`: `dotnet build -c Release -p:OpenUtauDir=<OpenUtau folder>`
-- `Installer`: `OPENUTAU_DIR=<OpenUtau folder> ./build.sh` builds both and writes `dist/kerosampler-setup.exe`.
-- `dev`: headless plugin migration test and pitch analysis scripts.
-
-**Versioning**: `<OpenUtau version>-<release>`, e.g. `0.1.576-1` = built for OpenUtau 0.1.576, release 1. The release number changes only when a build is published. To release, set `VERSION`, build the installer and tag the commit with the same version.
-
 ## Acknowledgments
 
 - [OpenUtau](https://github.com/openutau/OpenUtau) by StAkira and contributors: the worldline engine and resampler code that renders each note
@@ -103,6 +94,6 @@ OpenUtau's worldline flags work as usual: **g** (gender), **Mt** (tension), **Mb
 
 ## License
 
-MIT (see [LICENSE](LICENSE)). Third-party code keeps its own permissive license; see [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
+MIT (see [LICENSE](LICENSE)). Third-party code keeps its own permissive license; see [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt). Building from source: [BUILDING.md](BUILDING.md).
 
 Auto-Tune is a registered trademark of Antares Audio Technologies. kerosampler is not affiliated with or endorsed by Antares.
