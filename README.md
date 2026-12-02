@@ -4,6 +4,10 @@ A hard-tune resampler for OpenUtau: Auto-Tune-style pitch correction that gives 
 
 Auto-Tune (hard-tune) resampler for OpenUtau · OpenUtau용 오토튠(하드튠) 효과 리샘플러 · OpenUtau用オートチューン(ケロケロボイス)リサンプラー
 
+## Sample
+
+Before → after: [kerosampler-sample.mp4](docs/samples/kerosampler-sample.mp4) (kerosampler off, then on)
+
 ## Features
 
 - **Same voice as OpenUtau**: notes are rendered by OpenUtau's own worldline engine first, so only the tuning changes.
