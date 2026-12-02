@@ -27,14 +27,14 @@ Var DataDir                       ; OpenUtau data folder (Resamplers lives here)
 !define OLD_UNINST_DIR "$LOCALAPPDATA\OpenUtauAutotune"
 
 !define MUI_ABORTWARNING
-!define MUI_WELCOMEPAGE_TEXT "This installs kerosampler ${PRODUCT_VERSION}, a hard-tune resampler for OpenUtau.$\r$\n$\r$\nAfter installing, set a track's renderer to CLASSIC and its resampler to kerosampler to pitch-snap every note. Per-part settings are in the piano roll under Batch Edits > Others > Kero settings.$\r$\n$\r$\nAn earlier 'OpenUtau autotune' install is replaced.$\r$\n$\r$\nClose OpenUtau before continuing."
+!define MUI_WELCOMEPAGE_TEXT "This installs kerosampler ${PRODUCT_VERSION}, a hard-tune resampler for OpenUtau.$\r$\n$\r$\nAfter installing, set a track's renderer to CLASSIC and its resampler to kerosampler to pitch-snap every note. Per-part settings are in the piano roll under Batch Edits > External > Kero settings.$\r$\n$\r$\nAn earlier 'OpenUtau autotune' install is replaced.$\r$\n$\r$\nClose OpenUtau before continuing."
 !insertmacro MUI_PAGE_WELCOME
 !insertmacro MUI_PAGE_LICENSE "LICENSE.txt"
 !define MUI_DIRECTORYPAGE_TEXT_TOP "Select the folder that contains OpenUtau.exe. An installed OpenUtau is found automatically; for the portable version, select its folder."
 !define MUI_DIRECTORYPAGE_TEXT_DESTINATION "OpenUtau folder"
 !insertmacro MUI_PAGE_DIRECTORY
 !insertmacro MUI_PAGE_INSTFILES
-!define MUI_FINISHPAGE_TEXT "Installation complete.$\r$\n$\r$\nStart OpenUtau and, in the track settings, choose$\r$\n  Renderer: CLASSIC$\r$\n  Resampler: kerosampler\kerosampler.exe$\r$\n$\r$\nPer-part settings: piano roll > Batch Edits > Others > Kero settings.$\r$\n$\r$\nTracks that used the old autotune resampler need kerosampler selected again."
+!define MUI_FINISHPAGE_TEXT "Installation complete.$\r$\n$\r$\nStart OpenUtau, then:$\r$\n  Track header: click the renderer name and choose CLASSIC$\r$\n  Track settings (gear): Resampler kerosampler\kerosampler.exe$\r$\n$\r$\nPer-part settings: piano roll > Batch Edits > External > Kero settings.$\r$\n$\r$\nTracks that used the old autotune resampler need kerosampler selected again."
 !insertmacro MUI_PAGE_FINISH
 
 !insertmacro MUI_UNPAGE_CONFIRM

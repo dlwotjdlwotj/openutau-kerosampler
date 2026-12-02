@@ -11,7 +11,7 @@ using Serilog;
 
 namespace Kerosampler {
     /// <summary>
-    /// Appears in the piano roll under Batch Edits → Others. OpenUtau creates external batch
+    /// Appears in the piano roll under Batch Edits → External. OpenUtau creates external batch
     /// edits when the piano roll is built, so the constructor also starts the part sync.
     /// </summary>
     public class KeroPlugin : BatchEdit {

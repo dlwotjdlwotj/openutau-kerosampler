@@ -14,7 +14,7 @@ OpenUtau용 오토튠(하드튠) 효과 리샘플러 · OpenUtau用オートチ�
 
 - **Hard tune on every note**: notes snap to the scale; pitch moves become steps with the characteristic texture (TD-PSOLA).
 - **Same voice as OpenUtau**: notes are rendered by OpenUtau's own worldline engine first, so only the tuning changes.
-- **Per-part settings**: key, scale or hand-picked notes on a piano keyboard, amount and retune speed, set from **Batch Edits → Others → Kero settings...**. Key and scale can be detected from the part's notes.
+- **Per-part settings**: key, scale or hand-picked notes on a piano keyboard, amount and retune speed, set from **Batch Edits → External → Kero settings...**. Key and scale can be detected from the part's notes.
 - **No setup to try it**: chromatic scale and full hard tune by default; choose the resampler and press play.
 
 ## Install
@@ -39,12 +39,20 @@ kerosampler was called "OpenUtau autotune" before. The installer removes the old
 
 ## Usage
 
-1. Open the track settings and set **Renderer: CLASSIC** and **Resampler: kerosampler**.
-2. Press play. The whole track is hard-tuned.
+1. In the track header, click the renderer name (WORLDLINE-R by default) and choose **CLASSIC**.
+2. Open the track settings (gear icon) and choose **Resampler: kerosampler\kerosampler.exe**. **Set As Default** makes it the default for new CLASSIC tracks.
+
+   ![Track Settings with kerosampler selected](docs/track-settings.png)
+
+3. Press play. The whole track is hard-tuned.
 
 ### Kero Settings
 
-Open a part in the piano roll and choose **Batch Edits → Others → Kero settings...**.
+Open a part in the piano roll and choose **Batch Edits → External → Kero settings...**.
+
+![Batch Edits → External → Kero settings...](docs/batch-menu.png)
+
+![Kero Settings window](docs/kero-settings.png)
 
 | Setting | What it does |
 |---|---|
