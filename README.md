@@ -6,9 +6,11 @@ Auto-Tune (hard-tune) resampler for OpenUtau · OpenUtau용 오토튠(하드튠)
 
 ## Sample
 
-Before → after (kerosampler off, then on):
+<div align="center">
 
-https://github.com/user-attachments/assets/b9cc9315-de2c-4f68-9e8f-5ac8bb67e35b
+https://github.com/user-attachments/assets/2df847bf-a5ff-4d99-b871-04a5e703b81d
+
+</div>
 
 ## Features
 
@@ -21,7 +23,7 @@ Built for OpenUtau 0.1.576.
 
 1. Download the installer:
 
-   [![Download kerosampler-setup.exe](https://img.shields.io/badge/download-kerosampler--setup.exe-4ea6ea?style=for-the-badge&logo=github&labelColor=FF347C)](https://github.com/dlwotjdlwotj/openutau-kerosampler/releases/latest/download/kerosampler-setup.exe)
+   <p align="center"><a href="https://github.com/dlwotjdlwotj/openutau-kerosampler/releases/latest/download/kerosampler-setup.exe"><img src="https://img.shields.io/badge/download-kerosampler--setup.exe-4ea6ea?style=for-the-badge&amp;logo=github&amp;labelColor=FF347C" alt="Download kerosampler-setup.exe"></a></p>
 
 2. Close OpenUtau and run the installer. An installed OpenUtau is found automatically; for the portable version, select the folder that contains OpenUtau.exe.
 
@@ -32,17 +34,17 @@ The installer and exe are not code-signed, so Windows SmartScreen may warn on fi
 1. In the track header, click the renderer name and choose **CLASSIC**.
 2. Click the gear icon and set **Resampler** to **kerosampler\kerosampler.exe**.
 
-   ![Track Settings](docs/track-settings.png)
+   <p align="center"><img src="docs/track-settings.png" alt="Track Settings"></p>
 
 ### Per-part settings
 
 1. In the piano roll, choose **Batch Edits → External → Kero settings...**.
 
-   ![Batch Edits menu](docs/batch-menu.png)
+   <p align="center"><img src="docs/batch-menu.png" alt="Batch Edits menu"></p>
 
 2. Pick the key and scale (**Auto** detects them), then press **Apply to part**.
 
-   ![Kero Settings](docs/kero-settings.png)
+   <p align="center"><img src="docs/kero-settings.png" alt="Kero Settings"></p>
 
 | Setting | |
 |---|---|
